@@ -24,5 +24,14 @@ I'm interested in **Full-Stack**, **Machine Learning**, and **Embedded Systems**
 | [Book & Song Recommender](https://github.com/arvinbm/Book-Song-Recommendation-Web-Application) | Node.js app with 3D Earth visualization, user auth, and CI/CD via GitHub Actions |
 | [Bluetooth Speaker](https://github.com/arvinbm/CMPT433-Bluetooth-Speaker) | Embedded systems project on BeagleBone with HAL architecture, BlueZ Bluetooth, LCD, ARM cross-compilation |
 
+## 🧩 More Projects
+| Project | What it is |
+|---|---|
+| [Fast Fourier Transform](https://github.com/arvinbm/FAST_FOURIER_TRANSFORM) | Cooley-Tukey FFT in C++ in three versions: serial, multithreaded with `std::thread`, and distributed with MPI |
+| [Data Influence Analysis](https://github.com/arvinbm/DATA_INFLUENCE_ANALYSIS) | Flask app that ranks the most influential rows of a CSV dataset with Leave-One-Out and Shapley values |
+| [Holiday Recommendation System](https://github.com/arvinbm/Holiday-Recommendation-System) | PySpark ETL over 25 years of weather data and a scikit-learn ensemble that recommends US holiday destinations |
+| [Rotating Cow](https://github.com/arvinbm/Rotating_Cow) | Interactive 3D scene in raw WebGL2 and GLSL with Phong lighting and a moving spotlight |
+| [TODO API](https://github.com/arvinbm/todo_api) | REST API for a to-do list in Haskell with Scotty and Aeson |
+
 ## Get in touch
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arvin-bayat-manesh)
